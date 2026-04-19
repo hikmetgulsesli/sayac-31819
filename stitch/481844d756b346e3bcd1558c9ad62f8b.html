@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Sayac-31819 - Mobil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ffb4ab",
+                      "inverse-on-surface": "#2f2e43",
+                      "on-tertiary-container": "#00311c",
+                      "secondary-fixed": "#84f8c4",
+                      "on-primary-fixed-variant": "#91002b",
+                      "on-secondary": "#003825",
+                      "on-tertiary": "#003921",
+                      "surface": "#111125",
+                      "surface-bright": "#37374d",
+                      "tertiary": "#67dc9f",
+                      "on-primary": "#67001c",
+                      "inverse-surface": "#e2e0fc",
+                      "on-tertiary-fixed": "#002111",
+                      "surface-container": "#1e1e32",
+                      "surface-container-highest": "#333348",
+                      "outline": "#a9898a",
+                      "on-secondary-container": "#003120",
+                      "surface-variant": "#333348",
+                      "surface-container-lowest": "#0c0c1f",
+                      "surface-container-high": "#28283d",
+                      "surface-tint": "#ffb2b7",
+                      "primary-fixed": "#ffdadb",
+                      "surface-container-low": "#1a1a2e",
+                      "secondary": "#66dca9",
+                      "tertiary-fixed": "#84f9ba",
+                      "on-background": "#e2e0fc",
+                      "background": "#111125",
+                      "secondary-container": "#22a476",
+                      "on-error-container": "#ffdad6",
+                      "on-surface": "#e2e0fc",
+                      "error-container": "#93000a",
+                      "on-primary-fixed": "#40000e",
+                      "on-secondary-fixed-variant": "#005138",
+                      "on-tertiary-fixed-variant": "#005232",
+                      "on-secondary-fixed": "#002114",
+                      "on-surface-variant": "#e2bebf",
+                      "surface-dim": "#111125",
+                      "primary": "#ffb2b7",
+                      "on-error": "#690005",
+                      "primary-fixed-dim": "#ffb2b7",
+                      "tertiary-fixed-dim": "#67dc9f",
+                      "outline-variant": "#5a4042",
+                      "on-primary-container": "#5b0017",
+                      "inverse-primary": "#b71d3f",
+                      "tertiary-container": "#25a46d",
+                      "secondary-fixed-dim": "#66dca9",
+                      "primary-container": "#fc536d"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Space Grotesk"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Inter"
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+             font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col items-center justify-center relative overflow-hidden max-w-[480px] mx-auto sm:border sm:border-surface-container-high sm:shadow-2xl">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#111125] dark:bg-slate-950 max-w-[480px] mx-auto left-1/2 -translate-x-1/2">
+<div class="text-xl font-bold font-['Space_Grotesk'] text-[#fc536d] tracking-tighter">
+            Sayac-31819
+        </div>
+<div class="flex gap-4">
+<button class="text-slate-400 hover:opacity-80 transition-opacity Active: scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="text-slate-400 hover:opacity-80 transition-opacity Active: scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full flex flex-col items-center justify-center px-6 pt-24 pb-32">
+<!-- Counter Value Section -->
+<div class="w-full flex flex-col items-center justify-center mb-16 relative">
+<h2 class="font-headline text-[1.75rem] font-semibold text-on-surface-variant mb-2">Mevcut Değer</h2>
+<div class="font-headline text-[5rem] font-bold tracking-[-0.02em] text-on-surface leading-none tabular-nums text-center">
+                1,248
+            </div>
+</div>
+<!-- Vertical Button Layout -->
+<div class="w-full flex flex-col gap-6">
+<!-- Large Primary Increase Button -->
+<button class="w-full h-24 bg-gradient-to-br from-primary to-primary-container text-on-primary-container rounded-xl flex items-center justify-center shadow-[0_8px_32px_rgba(252,83,109,0.2)] active:scale-[0.98] transition-transform duration-150 relative overflow-hidden group">
+<div class="absolute inset-0 bg-white/0 group-hover:bg-white/10 transition-colors"></div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-1 icon-fill" data-icon="add" data-weight="fill">add</span>
+<span class="font-label text-sm font-medium tracking-widest uppercase">Arttır</span>
+</div>
+</button>
+<!-- Decrease & Reset Row -->
+<div class="w-full grid grid-cols-2 gap-4">
+<!-- Decrease Button -->
+<button class="h-16 bg-surface-container-high hover:bg-surface-container-highest text-on-surface rounded-lg flex items-center justify-center active:scale-[0.98] transition-all duration-150 shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+<span class="material-symbols-outlined mr-2" data-icon="remove">remove</span>
+<span class="font-label text-xs font-medium tracking-wider uppercase">Azalt</span>
+</button>
+<!-- Reset Button -->
+<button class="h-16 bg-surface-container hover:bg-surface-container-low text-error rounded-lg flex items-center justify-center active:scale-[0.98] transition-all duration-150 shadow-[0_4px_16px_rgba(0,0,0,0.2)] border border-error/10">
+<span class="material-symbols-outlined mr-2" data-icon="refresh">refresh</span>
+<span class="font-label text-xs font-medium tracking-wider uppercase">Sıfırla</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#1a1a2e] dark:bg-slate-900 rounded-t-2xl bg-gradient-to-t from-[#111125] to-[#1a1a2e] shadow-[0_-4px_24px_rgba(0,0,0,0.4)] max-w-[480px] mx-auto left-1/2 -translate-x-1/2">
+<button class="flex flex-col items-center justify-center text-[#fc536d] bg-[#fc536d]/10 rounded-xl px-4 py-2 hover:text-[#fc536d] transition-all Active: scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="add_circle">add_circle</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Counter</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-[#fc536d] transition-all Active: scale-90 duration-200 px-4 py-2">
+<span class="material-symbols-outlined mb-1" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Stats</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-[#fc536d] transition-all Active: scale-90 duration-200 px-4 py-2">
+<span class="material-symbols-outlined mb-1" data-icon="inventory_2">inventory_2</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Archive</span>
+</button>
+</nav>
+</body></html>

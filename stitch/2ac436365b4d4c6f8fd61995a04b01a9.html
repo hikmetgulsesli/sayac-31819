@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayac-31819 - Boş Durum</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ffb4ab",
+                        "inverse-on-surface": "#2f2e43",
+                        "on-tertiary-container": "#00311c",
+                        "secondary-fixed": "#84f8c4",
+                        "on-primary-fixed-variant": "#91002b",
+                        "on-secondary": "#003825",
+                        "on-tertiary": "#003921",
+                        "surface": "#111125",
+                        "surface-bright": "#37374d",
+                        "tertiary": "#67dc9f",
+                        "on-primary": "#67001c",
+                        "inverse-surface": "#e2e0fc",
+                        "on-tertiary-fixed": "#002111",
+                        "surface-container": "#1e1e32",
+                        "surface-container-highest": "#333348",
+                        "outline": "#a9898a",
+                        "on-secondary-container": "#003120",
+                        "surface-variant": "#333348",
+                        "surface-container-lowest": "#0c0c1f",
+                        "surface-container-high": "#28283d",
+                        "surface-tint": "#ffb2b7",
+                        "primary-fixed": "#ffdadb",
+                        "surface-container-low": "#1a1a2e",
+                        "secondary": "#66dca9",
+                        "tertiary-fixed": "#84f9ba",
+                        "on-background": "#e2e0fc",
+                        "background": "#111125",
+                        "secondary-container": "#22a476",
+                        "on-error-container": "#ffdad6",
+                        "on-surface": "#e2e0fc",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#40000e",
+                        "on-secondary-fixed-variant": "#005138",
+                        "on-tertiary-fixed-variant": "#005232",
+                        "on-secondary-fixed": "#002114",
+                        "on-surface-variant": "#e2bebf",
+                        "surface-dim": "#111125",
+                        "primary": "#ffb2b7",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "tertiary-fixed-dim": "#67dc9f",
+                        "outline-variant": "#5a4042",
+                        "on-primary-container": "#5b0017",
+                        "inverse-primary": "#b71d3f",
+                        "tertiary-container": "#25a46d",
+                        "secondary-fixed-dim": "#66dca9",
+                        "primary-container": "#fc536d"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Space Grotesk"],
+                        body: ["Inter"],
+                        label: ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#111125] dark:bg-slate-950 docked full-width top-0 bg-[#111125] flat no-border flex justify-between items-center w-full px-6 py-4 fixed z-40">
+<div class="text-xl font-bold font-['Space_Grotesk'] text-[#fc536d] tracking-tighter hover:opacity-80 transition-opacity">
+            Sayac-31819
+        </div>
+<div class="flex gap-4">
+<button class="text-slate-400 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-2xl" data-icon="settings">settings</span>
+</button>
+<button class="text-slate-400 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-2xl" data-icon="history">history</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center pt-24 pb-28 px-4 relative z-10">
+<!-- Empty State Container -->
+<div class="w-full max-w-md bg-surface-container-low rounded-[12px] p-8 flex flex-col items-center relative overflow-hidden shadow-[0_24px_48px_rgba(0,0,0,0.4)]">
+<!-- Subtle Tonal Accent -->
+<div class="absolute -top-24 -right-24 w-48 h-48 bg-primary-container/5 rounded-full blur-3xl"></div>
+<!-- Instruction Text -->
+<p class="font-body text-on-surface-variant text-sm mb-12 text-center tracking-wide font-medium relative z-10">
+                Saymaya başlamak için butonları kullanın.
+            </p>
+<!-- Counter Display -->
+<div class="flex items-center justify-center mb-16 relative z-10">
+<h1 class="font-headline text-[5.5rem] font-bold text-on-surface leading-none tracking-[-0.02em] select-none opacity-40 mix-blend-screen transition-all duration-300">
+                    0
+                </h1>
+</div>
+<!-- Controls Unit (Asymmetric Design) -->
+<div class="flex items-center gap-6 w-full px-4 relative z-10">
+<!-- Decrease Button (Minimalist Secondary) -->
+<button class="w-14 h-14 rounded-[8px] bg-surface-container-highest text-on-surface-variant flex items-center justify-center hover:bg-surface-bright transition-colors duration-150 active:scale-95 shadow-[0_8px_16px_rgba(0,0,0,0.2)]">
+<span class="material-symbols-outlined text-3xl font-light" data-icon="remove">remove</span>
+</button>
+<!-- Increase Button (Primary Dominant) -->
+<button class="flex-grow h-16 rounded-[8px] bg-gradient-to-tr from-primary to-primary-container text-on-primary-container flex items-center justify-center hover:opacity-90 transition-all duration-150 active:scale-[0.98] shadow-[0_12px_24px_rgba(252,83,109,0.2)]">
+<span class="material-symbols-outlined text-4xl font-medium" data-icon="add">add</span>
+</button>
+</div>
+<!-- Ghost Reset Button -->
+<button class="mt-8 text-on-surface-variant text-xs font-label uppercase tracking-widest hover:text-on-surface transition-colors focus:bg-surface-container-highest px-4 py-2 rounded">
+                 Sıfırla
+             </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-[#1a1a2e] dark:bg-slate-900 docked full-width bottom-0 rounded-t-2xl bg-gradient-to-t from-[#111125] to-[#1a1a2e] shadow-[0_-4px_24px_rgba(0,0,0,0.4)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 md:hidden">
+<!-- Active Tab: Counter -->
+<a class="flex flex-col items-center justify-center text-[#fc536d] bg-[#fc536d]/10 rounded-xl px-4 py-2 hover:text-[#fc536d] transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="add_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Counter</span>
+</a>
+<!-- Inactive Tab: Stats -->
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-[#fc536d] transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Stats</span>
+</a>
+<!-- Inactive Tab: Archive -->
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-[#fc536d] transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="inventory_2">inventory_2</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Archive</span>
+</a>
+</nav>
+</body></html>

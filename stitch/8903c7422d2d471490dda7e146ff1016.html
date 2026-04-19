@@ -1,0 +1,40 @@
+# Sayac-31819 — Urun Gereksinimleri Dokumani (PRD)
+
+## 1. Genel Bakis
+Sayac-31819, kullanicilarin sayisal degerleri artirma, azaltma ve sifirlama islemlerini gerceklestirebilecekleri basit ve modern bir web sayaci uygulamasidir. Uygulama tarayicida localStorage ile veri kaliciligi saglar. Turkce arayuz ile yerel kullanicilara dogal ve akici bir deneyim sunar.
+
+## 2. Hedefler
+- Artirim/Azaltim/Sifirla
+- Veri Kaliciligi (localStorage)
+- WCAG 2.1 AA Erisilebilirlik
+- Mobil Uyumluluk
+- Hizli Yukleme
+- Minimal Tasarim
+
+## 3. Tech Stack Detayi
+- React 18, Vite 5.x, TypeScript, Tailwind CSS 3.x, Lucide React, Inter & Space Grotesk fonts.
+
+## 4. Fonksiyonel Gereksinimler
+- Artir butonu ("Arttir")
+- Azalt butonu ("Azalt")
+- Sifirla butonu ("Sifirla")
+- Sayac degeri gosterimi (Space Grotesk, 96px)
+
+## 6. UI/UX Gereksinimleri
+**Renk Paleti:**
+- Background: #1a1a2e
+- Surface: #16213e
+- Primary: #e94560
+- Secondary: #0f9b6e
+- Text: #ffffff
+- Text Muted: #a0a0a0
+
+**Tipografi:**
+- Sayac Degeri: Space Grotesk, 96px, 700
+- Baslik: Space Grotesk, 24px, 600
+- Buton Metni: Inter, 18px, 500
+
+## 10. Ekranlar (Screens)
+1. Ana Sayac Ekrani: Merkezi sayac degeri, artir/azalt/sifirla butonlari.
+2. Mobil Uyumlu Duzen: 320px-480px mobil gorunum, dikey buton duzeni.
+3. Bos Durum: Ilk acilisda 0 degeri gosterimi.
